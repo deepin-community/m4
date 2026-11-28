@@ -1,3 +1,12 @@
+m4 (1.4.19-8deepin1) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-107189 (medium) - m4: fix undefined behavior for
+    frozen INT_MAX   Upstream:
+    https://cgit.git.savannah.gnu.org/cgit/m4.git/commit/?id=69aef802fb2
+    5ab600d37210f44e5128633cbc432
+
+ -- deepin-ci-robot <packages@deepin.org>  Sat, 28 Nov 2026 08:10:34 +0800
+
 m4 (1.4.19-8) unstable; urgency=medium
 
   * Add missing autopkgtest dependency on make.
